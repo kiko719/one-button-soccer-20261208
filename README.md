@@ -1,6 +1,8 @@
 # One-Button Soccer — Kiko FC vs Ash XI
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-2f7bff)](https://make.fun/c/best-soccer-game-20261207-1600)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/kiko719/one-button-soccer-20261208/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/kiko719/one-button-soccer-20261208/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 Entry for the make.fun bounty **[Make the best soccer game](https://make.fun/c/best-soccer-game-20261207-1600)** (`best-soccer-game-20261207-1600`, $100 pot, 50 paid places, deadline 2026-12-08 23:00 WIB). Fee $0.
 
